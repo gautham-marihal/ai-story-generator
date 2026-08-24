@@ -71,7 +71,7 @@ The application follows a simple two-stage AI workflow:
                 ┌──────────────────────┐
                 │   Complete Storybook │
                 │                      │
-                │   📖 Story + 🎨 Art  │
+                │   📖 Story + 🎨 Art │
                 └──────────────────────┘
 ```
 
